@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7ef;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+header {
+    background-color: #254d3b;
+    padding: 18px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: Georgia, serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c9d9b8;
+}
+
+.Webinfo {
+    padding: 90px 10%;
+    background-color: #e8eddf;
+}
+
+.Webinfo > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.Webinfo img {
+    width: 48%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.description {
+    flex: 1;
+}
+
+.description .short {
+    color: #527b5d;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.description h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #254d3b;
+    margin-bottom: 20px;
+}
+
+.description p {
+    font-size: 17px;
+    color: #555;
+}
+
+/* MAIN CONTENT AND SIDEBAR LAYOUT */
+.page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(250px, 1fr);
+    gap: 30px;
+    max-width: 1500px;
+    margin: auto;
+    padding: 30px 5%;
+    align-items: start;
+}
+
+.main-content {
+    min-width: 0;
+}
+
+/* COURSES AND TUTORIALS */
+.courseinfo,
+.guides {
+    padding: 45px 2%;
+}
+
+.courseinfo h2,
+.guides h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #254d3b;
+    margin-bottom: 35px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.box {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.13);
+}
+
+.box img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.box-content {
+    padding: 20px;
+}
+
+.box-content h3 {
+    color: #315c43;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.box-content p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.box-content a {
+    display: inline-block;
+    background-color: #315c43;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.box-content a:hover {
+    background-color: #527b5d;
+}
+
+.guides {
+    background-color: #e8eddf;
+    border-radius: 12px;
+}
+
+.hacks {
+    background-color: #dce6d3;
+    padding: 25px 20px;
+    border: 1px solid #c4d4b9;
+    border-radius: 15px;
+    margin-top: 45px;
+    position: sticky;
+    top: 100px;
+}
+
+.hacks h2 {
+    color: #254d3b;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #b7c9aa;
+}
+
+.hacks article {
+    background-color: #f8f7ef;
+    padding: 18px 15px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #527b5d;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+.hacks article:last-child {
+    margin-bottom: 0;
+}
+
+.hacks article h3 {
+    color: #315c43;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.hacks article p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background-color: #254d3b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p:first-child {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+footer .footer {
+    font-size: 14px;
+    color: #dce6d3;
+}
+
+/* TABLET RESPONSIVENESS */
+@media screen and (max-width: 1000px) {
+
+    .page-layout {
+        grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+        gap: 20px;
+        padding: 25px 3%;
+    }
+
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .description h1 {
+        font-size: 38px;
+    }
+
+    .hacks {
+        padding: 20px 15px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .Webinfo {
+        padding: 45px 6%;
+    }
+
+    .Webinfo > div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Webinfo img {
+        width: 100%;
+        max-height: 250px;
+    }
+
+    .description h1 {
+        font-size: 35px;
+    }
+
+    .description p {
+        font-size: 15px;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        padding: 15px 5%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .courseinfo,
+    .guides {
+        padding: 35px 0;
+    }
+
+    .courseinfo h2,
+    .guides h2 {
+        font-size: 28px;
+    }
+
+    .hacks {
+        position: static;
+        margin: 25px 0;
+    }
+}
